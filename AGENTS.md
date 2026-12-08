@@ -12,8 +12,9 @@ NeoLine is an Angular + browser-extension wallet for Neo2, Neo3, and NeoX (EVM).
 - Preserve chain compatibility for `Neo2`, `Neo3`, `NeoX`; do not remove legacy neon aliases unless explicitly planned.
 
 ## Quick Start & Commands
-- `nvm use`: switch to Node version from `.nvmrc`.
-- `npm run installAll`: install dependencies and neon alias packages.
+- Run `nvm use` to select the Node.js version in `.nvmrc`. Use the npm version specified in `package.json`.
+- Run `npm ci` to install dependencies from `package-lock.json`.
+- Run `npm install` when changing dependency declarations and include the updated lockfile with `package.json`.
 - `npm run start`: local dev server (`localhost:4200`).
 - `npm run debug`: dev server + auto-open browser.
 - `npm run lint`: Angular ESLint checks.
@@ -27,8 +28,6 @@ Build pipeline:
 1. `ng build` outputs app assets to `dist/`.
 2. Angular build applies `index-html-transform.js` before packaging.
 3. `build:crx:*` uses webpack (`extension/webpack.config.js`) to bundle extension scripts and merge manifest JSON.
-
-Environment baseline: Node `>=16.20.1`, npm `~8.19.4`.
 
 ## Repository Map
 - `src/`: Angular app.
