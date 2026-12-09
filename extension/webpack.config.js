@@ -89,6 +89,7 @@ module.exports = (env) => {
       plugins: [
         new webpack.ProvidePlugin({
           Buffer: ["buffer", "Buffer"],
+          process: "process/browser.js",
         }),
       ],
       performance: {
@@ -130,6 +131,7 @@ module.exports = (env) => {
       plugins: [
         new webpack.ProvidePlugin({
           Buffer: ["buffer", "Buffer"],
+          process: "process/browser.js",
         }),
       ],
       performance: {
@@ -171,6 +173,7 @@ module.exports = (env) => {
       plugins: [
         new webpack.ProvidePlugin({
           Buffer: ["buffer", "Buffer"],
+          process: "process/browser.js",
         }),
       ],
       performance: {

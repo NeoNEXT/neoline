@@ -266,7 +266,7 @@ export function getWalletType() {
       if (wallet && isN3Address(wallet.accounts[0].address, 53)) {
         currChainType = 'Neo3';
       }
-      if (ethers.isAddress(wallet.accounts[0].address)) {
+      if (wallet && ethers.isAddress(wallet.accounts[0].address)) {
         currChainType = 'NeoX';
       }
       resolve(currChainType);
