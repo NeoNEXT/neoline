@@ -1034,7 +1034,7 @@
   "AddAccountOrHardwareWallet": {
     "message": "Add account or hardware wallet"
   },
-  "AddAccount": {
+  "AddChainAccount": {
     "message": "Add {{chain}} account"
   },
   "addAccount": {
@@ -1487,7 +1487,7 @@
   "authorizationNftRevokeApprovalForAllDescription": {
     "message": "You are revoking someone's permission to withdraw NFTs from your account."
   },
-  "withdraw": {
+  "authorizationWithdraw": {
     "message": "Withdraw"
   },
   "all": {

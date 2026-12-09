@@ -1034,7 +1034,7 @@
   "AddAccountOrHardwareWallet": {
     "message": "添加钱包/连接硬件钱包"
   },
-  "AddAccount": {
+  "AddChainAccount": {
     "message": "添加 {{chain}} 钱包"
   },
   "addAccount": {
@@ -1487,7 +1487,7 @@
   "authorizationNftRevokeApprovalForAllDescription": {
     "message": "您正在删除其他人从您的账户中提取 NFT 的权限。"
   },
-  "withdraw": {
+  "authorizationWithdraw": {
     "message": "提取"
   },
   "all": {

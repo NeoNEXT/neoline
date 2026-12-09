@@ -1034,7 +1034,7 @@
   "AddAccountOrHardwareWallet": {
     "message": "ウォレットを追加/ハードウェアウォレットを接続"
   },
-  "AddAccount": {
+  "AddChainAccount": {
     "message": "{{chain}}ウォレットを追加"
   },
   "addAccount": {
@@ -1487,7 +1487,7 @@
   "authorizationNftRevokeApprovalForAllDescription": {
     "message": "あなたのアカウントから NFT を引き出す第三者の権限を削除します。"
   },
-  "withdraw": {
+  "authorizationWithdraw": {
     "message": "引き出し"
   },
   "all": {

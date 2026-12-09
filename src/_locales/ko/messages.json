@@ -1034,7 +1034,7 @@
   "AddAccountOrHardwareWallet": {
     "message": "계정 또는 하드웨어 지갑 추가"
   },
-  "AddAccount": {
+  "AddChainAccount": {
     "message": "{{chain}} 계정 추가"
   },
   "addAccount": {
@@ -1487,7 +1487,7 @@
   "authorizationNftRevokeApprovalForAllDescription": {
     "message": "다른 사람이 계정에서 NFT를 출금할 수 있는 권한을 제거합니다."
   },
-  "withdraw": {
+  "authorizationWithdraw": {
     "message": "출금"
   },
   "all": {

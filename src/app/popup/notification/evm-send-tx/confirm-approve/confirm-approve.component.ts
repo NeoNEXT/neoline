@@ -206,7 +206,7 @@ export class PopupNoticeEvmConfirmApproveComponent implements OnInit {
     if (this.isRevokeApproval) {
       return 'NFT';
     }
-    return 'withdraw';
+    return 'authorizationWithdraw';
   }
 
   get showSpenderInfo(): boolean {

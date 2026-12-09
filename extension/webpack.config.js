@@ -60,8 +60,6 @@ module.exports = (env) => {
       entry: {
         neoline: "./extension/neoline/index.ts",
         dapi: "./extension/dapi/index.ts",
-        common: "./extension/common/index.ts",
-        data_module_neo2: "./extension/common/data_module_neo2.ts",
       },
       output: {
         filename: "[name].js",
@@ -102,8 +100,6 @@ module.exports = (env) => {
       entry: {
         neolineN3: "./extension/neoline/neo3.ts",
         dapiN3: "./extension/dapi/neo3.ts",
-        common: "./extension/common/index.ts",
-        data_module_neo3: "./extension/common/data_module_neo3.ts",
       },
       output: {
         filename: "[name].js",
@@ -144,10 +140,7 @@ module.exports = (env) => {
       entry: {
         neolineEVM: "./extension/neoline/evm.ts",
         dapiEVM: "./extension/dapi/evm.ts",
-        common: "./extension/common/index.ts",
-        data_module_evm: "./extension/common/data_module_evm.ts",
         dapiN3V2: "./extension/dapi/neo3-v2.ts",
-        data_module_neo3_v2: "./extension/common/data_module_neo3_v2.ts",
       },
       output: {
         filename: "[name].js",
