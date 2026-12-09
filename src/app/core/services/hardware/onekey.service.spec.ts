@@ -49,7 +49,7 @@ describe('OneKeyService web SDK initialization', () => {
     await Promise.all([service.getDeviceStatus(), service.getDeviceStatus()]);
     expect(sdk.init).toHaveBeenCalledOnceWith(jasmine.objectContaining({
       env: 'webusb',
-      connectSrc: 'https://jssdk.onekey.so/1.2.0/',
+      connectSrc: 'https://jssdk.onekey.so/1.2.11/',
       fetchConfig: true,
     }));
     expect(sdk.on).toHaveBeenCalledTimes(1);

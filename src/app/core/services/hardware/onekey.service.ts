@@ -415,8 +415,7 @@ export class OneKeyService {
         });
         const initialized = await HardwareSDK.init({
           env: 'webusb',
-          // SDK 1.2.1 is published, but its versioned iframe host returns 404.
-          connectSrc: 'https://jssdk.onekey.so/1.2.0/',
+          connectSrc: 'https://jssdk.onekey.so/1.2.11/',
           debug: !environment.production,
           fetchConfig: true,
         });
